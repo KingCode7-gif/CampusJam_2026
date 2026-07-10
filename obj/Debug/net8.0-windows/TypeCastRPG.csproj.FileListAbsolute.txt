@@ -1,0 +1,14 @@
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\bin\Debug\net8.0-windows\TypeCastRPG.exe
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\bin\Debug\net8.0-windows\TypeCastRPG.deps.json
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\bin\Debug\net8.0-windows\TypeCastRPG.runtimeconfig.json
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\bin\Debug\net8.0-windows\TypeCastRPG.dll
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\bin\Debug\net8.0-windows\TypeCastRPG.pdb
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.AssemblyInfoInputs.cache
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.AssemblyInfo.cs
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.csproj.CoreCompileInputs.cache
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.dll
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\refint\TypeCastRPG.dll
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.pdb
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\TypeCastRPG.genruntimeconfig.cache
+C:\Tshepo Lobeko\2026_GOAT YEAR\Personal project\TypeCastRPG (1)\TypeCastRPG\obj\Debug\net8.0-windows\ref\TypeCastRPG.dll
